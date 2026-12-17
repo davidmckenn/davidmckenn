@@ -1,16 +1,19 @@
-## Hi there 👋
+# Abu David Mckenn
 
-<!--
-**davidmckenn/davidmckenn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder & CEO of **FENWOKE** — verified job vacancies in Sierra Leone.
+HR professional building **HONEYBADGER**, an AI opportunity discovery and application-assistance platform for jobs, scholarships, internships, fellowships, grants, training and admissions.
 
-Here are some ideas to get you started:
+## Building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🍯 **[HONEYBADGER](https://github.com/davidmckenn/honeybadger)** — automated scraper + posting agents, evidence-checked opportunities, specialist AI agents, password login, PWA. Cloudflare Workers · Supabase · OpenRouter · Brevo
+- 🌐 **[Portfolio](https://abudavidmckenn.vercel.app)** — HR professional profile
+
+## Focus
+
+Verified opportunities · Sierra Leone + worldwide · AI agents with human approval · zero-budget, scale-ready infrastructure
+
+## Skills
+
+**Vibe coding** — building real products fast with AI: prompt-driven development, staged builds, live testing on phone, iterating from screenshots and plain-language feedback. Also HR & recruitment, opportunity verification, product direction, Cloudflare/Supabase/GitHub workflows.
+
+📍 Freetown, Sierra Leone
