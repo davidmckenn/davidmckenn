@@ -1,6 +1,8 @@
+<p align="center"><img src="honeybadger-mascot.png" alt="HONEYBADGER mascot" width="220"></p>
+
 # Abu David Mckenn
 
-Founder & CEO of **FENWOKE** — verified job vacancies in Sierra Leone.
+Founder & CEO of **FENWOKE** — posting verified job opportunities in Sierra Leone.
 HR professional building **HONEYBADGER**, an AI opportunity discovery and application-assistance platform for jobs, scholarships, internships, fellowships, grants, training and admissions.
 
 ## Building
